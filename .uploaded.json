@@ -3,5 +3,10 @@
     "version": "1.0.4",
     "sourceHash": "819168e6e7e663f1e74248404a93c1119e1f49dc10cb8fc608e9b3d4e646086f",
     "uploaded": "2026-12-06T05:38:47.552Z"
+  },
+  "pt_test_broken": {
+    "version": "1.0.1",
+    "sourceHash": "bbc1bede7db58aa7c433c8b5b89da57261057c9021fe67e18991835781a81892",
+    "uploaded": "2026-12-06T06:11:32.675Z"
   }
 }
