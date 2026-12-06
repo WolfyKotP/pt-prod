@@ -1,0 +1,5 @@
+# Encrypted escrow builds must never be touched by Git.
+# Without this, line-ending conversion corrupts encrypted files
+# and the server fails to load them.
+* -text
+*.fxap binary
