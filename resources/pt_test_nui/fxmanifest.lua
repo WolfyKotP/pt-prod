@@ -6,7 +6,7 @@ lua54 'yes'
 
 name 'pt_test_nui'
 description 'Uploader test: NUI page. /pttestnui shows it, Escape closes it.'
-version '1.0.1'
+version '1.0.2'
 
 client_script 'client/main.lua'
 ui_page 'html/index.html'
