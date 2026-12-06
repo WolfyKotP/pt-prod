@@ -13,7 +13,7 @@ Encrypted escrow builds only, as downloaded from the Cfx Portal. This is what th
 From `pt/uploader` (with this repo cloned next to `pt`):
 
 ```
-npm run upload -- ../resources/<name> --notes "What changed" --deploy ../../pt-prod
+npm run upload -- ../resources/YOUR_RESOURCE --notes "What changed" --deploy ../../pt-prod
 ```
 
-The uploader checks the build contains a `.fxap`, replaces `resources/<name>/` whole, commits as `Deploy <name> <version>` and pushes. It refuses anything unencrypted.
+The uploader checks the build contains a `.fxap`, replaces `resources/YOUR_RESOURCE/` whole, commits as `Deploy <name> <version>` and pushes. It refuses anything unencrypted.
