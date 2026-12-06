@@ -5,7 +5,7 @@ lua54 'yes'
 
 name 'pt_test'
 description 'Escrow pipeline test. Prints a message on start.'
-version '1.0.2'
+version '1.0.3'
 
 shared_script 'config.lua'
 client_script 'client/main.lua'
