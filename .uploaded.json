@@ -13,5 +13,10 @@
     "version": "1.0.1",
     "sourceHash": "336b28611575fc45c952d12098c94ce5ee4ff0cacf882783ebaf755c84082e7f",
     "uploaded": "2026-12-06T11:44:40.537Z"
+  },
+  "pt_test_no_version": {
+    "version": "1.0.1",
+    "sourceHash": "c7fcbdc73718b145d14d0b660fa0bdb498e54b3e1ee23d996790afd1d16914fe",
+    "uploaded": "2026-12-06T11:44:57.150Z"
   }
 }
