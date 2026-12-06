@@ -18,5 +18,10 @@
     "version": "1.0.1",
     "sourceHash": "c7fcbdc73718b145d14d0b660fa0bdb498e54b3e1ee23d996790afd1d16914fe",
     "uploaded": "2026-12-06T11:44:57.150Z"
+  },
+  "pt_test_nui": {
+    "version": "1.0.1",
+    "sourceHash": "52ae181a8e304e02cdb25a2c53975319e27a2ca402ac9ed16ebbd8b7f99cc1f5",
+    "uploaded": "2026-12-06T11:45:13.608Z"
   }
 }

@@ -1,0 +1,3 @@
+body { margin: 0; font-family: sans-serif; }
+#box { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); background: #171b23; color: #e4e7ee; padding: 20px 28px; border-radius: 10px; }
+.hidden { display: none; }
